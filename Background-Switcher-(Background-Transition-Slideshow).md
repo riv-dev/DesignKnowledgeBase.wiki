@@ -1,11 +1,11 @@
 Description: When you want to transition backgrounds.  For example for key-visual or full page background.
 
-HTML:
+## HTML:
     <section class="key-visual-section">
           <!-- any text in here on top of key visual -->
     </section>
 
-CSS:
+## CSS:
 	.key-visual-section {
 							position: relative;
 							width: 100%;
@@ -22,18 +22,18 @@ CSS:
 							}
     }
 
-Javascript:
-        <script src="/assets/js/jquery.bgswitcher.js"></script>
+## Javascript:
+      <script src="/assets/js/jquery.bgswitcher.js"></script>
 
       <script>
-	$(".key-visual-section").bgswitcher({
-	images: [
+	    $(".key-visual-section").bgswitcher({
+	       images: [
 			"/assets/kv_img1.jpg",
 			"/assets/kv_img2.jpg",
 			"/assets/kv_img3.jpg"
-		], // Background images
-	effect: "fade", // fade, blind, clip, slide, drop, hide
-	loop: true,
-	interval: 3000
-	});
+		        ], // Background images
+	        effect: "fade", // fade, blind, clip, slide, drop, hide
+	        loop: true,
+	        interval: 3000
+	    });
       </script>
