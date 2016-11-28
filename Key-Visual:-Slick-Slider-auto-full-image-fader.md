@@ -1,3 +1,6 @@
+# Description:
+When you want to automatically transition images (similar to a background slideshow fade).
+
 ## HTML:
     <section class="key-visual-section">
          <ul class="kv-slider">
