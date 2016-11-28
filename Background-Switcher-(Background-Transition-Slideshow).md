@@ -1,4 +1,5 @@
 Description: When you want to transition backgrounds.  For example for key-visual or full page background.
+Original Reference and file download: https://github.com/rewish/jquery-bgswitcher
 
 ## HTML:
     <section class="key-visual-section">
